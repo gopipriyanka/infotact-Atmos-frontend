@@ -1,0 +1,125 @@
+.admin-dashboard-container {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+  background: #f0f3ff;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard-card {
+  background: white;
+  width: 90%;
+  max-width: 800px;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard-title {
+  font-size: 26px;
+  margin-bottom: 6px;
+}
+
+.dashboard-subtitle {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Stats */
+.stats-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.stat-box {
+  flex: 1;
+  padding: 15px;
+  background: #f4f6ff;
+  border-radius: 12px;
+  border: 1px solid #dfe3ff;
+  text-align: center;
+}
+
+.stat-box h3 {
+  margin: 0;
+  font-size: 22px;
+  color: #4a5cff;
+}
+
+.stat-box p {
+  margin: 0;
+  color: #444;
+  font-size: 14px;
+}
+
+/* Tickets */
+.ticket-section {
+  margin-bottom: 25px;
+}
+
+.ticket-section h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.ticket-card {
+  background: #eef2ff;
+  padding: 12px;
+  border-left: 5px solid #4a5cff;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.ticket-card h4 {
+  margin: 0 0 4px 0;
+}
+
+.ticket-card p {
+  margin: 0 0 6px 0;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: bold;
+  color: white;
+}
+
+.status-badge.pending {
+  background-color: #ffb74d;
+}
+
+.status-badge.resolved {
+  background-color: #4caf50;
+}
+
+/* Activity Feed */
+.activity-section {
+  margin-top: 25px;
+}
+
+.activity-section h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.activity-card {
+  background: #f0f3ff;
+  padding: 12px;
+  border-left: 4px solid #4a5cff;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.activity-card p {
+  margin: 0 0 4px 0;
+}
+
+.activity-card small {
+  color: #666;
+  font-size: 12px;
+}

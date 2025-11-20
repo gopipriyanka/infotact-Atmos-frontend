@@ -1,10 +1,12 @@
 import React, { useState } from "react";
 import "./Login.css";
 import axios from "axios";
+import { useNavigate } from "react-router-dom";
 
 const Login = ({ onLogin }) => {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const navigate = useNavigate();
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -14,8 +16,19 @@ const Login = ({ onLogin }) => {
         password,
       });
 
-      localStorage.setItem("token", res.data.token);
-      onLogin();
+
+    const { token, role } = res.data; // Backend must send user role
+      localStorage.setItem("token", token);
+      localStorage.setItem("role", role);
+
+      // Redirect based on role
+      if (role === "student") {
+        navigate("/student-dashboard");
+      } else if (role === "mentor") {
+        navigate("/mentor-dashboard");
+      } else if (role === "admin") {
+        navigate("/admin-dashboard");
+      }
     } catch (err) {
       alert("Invalid credentials");
     }
