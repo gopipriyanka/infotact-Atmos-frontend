@@ -6,6 +6,9 @@ import { AuthProvider } from "./context/AuthContext";
 import EmployeeDashboard from "./pages/EmployeeDashboard";
 import ManagerDashboard from "./pages/ManagerDashboard";
 //import ProtectedRoute from "./Route/ProtectedRoute.jsx";
+import KudosForm from "./components/KudosForm";
+import KudosFeed from "./components/KudosFeed";
+
 import "./styles.css";
 
 const App = () => {
@@ -40,6 +43,14 @@ const App = () => {
               <AdminDashboard />
             // </ProtectedRoute>
           }
+        />
+        <Route
+          path="/kudos-form"
+          element={<KudosForm />}
+        />
+        <Route
+          path="/kudos-feed"
+          element={<KudosFeed />}
         />
         </Routes>
       </BrowserRouter>

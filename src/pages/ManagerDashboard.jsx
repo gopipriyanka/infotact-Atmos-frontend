@@ -1,5 +1,10 @@
 import React, { useState } from "react";
 import "./ManagerDashboard.css";
+import KudosForm from "../components/KudosForm";
+import KudosFeed from "../components/KudosFeed";
+import io from "socket.io-client";
+
+const socket = io("http://localhost:5000");
 
 const ManagerDashboard = () => {
   const [filter, setFilter] = useState("All");

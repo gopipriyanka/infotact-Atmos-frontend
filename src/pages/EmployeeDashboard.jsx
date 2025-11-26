@@ -1,6 +1,10 @@
 import React, { useState } from "react";
 import "./EmployeeDashboard.css";
+import KudosForm from "../components/KudosForm.jsx";
+import KudosFeed from "../components/KudosFeed.jsx";
+import io from "socket.io-client";
 
+const socket = io("http://localhost:5000");
 const EmployeeDashboard = () => {
   const [tickets, setTickets] = useState([
     { id: 1, title: "Cannot access lab resources", status: "Pending" },
